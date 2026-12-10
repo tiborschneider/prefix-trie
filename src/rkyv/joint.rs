@@ -823,7 +823,7 @@ impl<P, T> Eq for ArchivedJointPrefixMap<P, T>
 where
     P: JointPrefix,
     T: Archive,
-    T::Archived: PartialEq,
+    T::Archived: Eq,
 {
 }
 
